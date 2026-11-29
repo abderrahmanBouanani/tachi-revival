@@ -20,6 +20,7 @@ import okhttp3.HttpUrl
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import okhttp3.OkHttpClient
 import okhttp3.Request
+import okhttp3.Response
 import org.jsoup.nodes.Document
 import org.jsoup.nodes.Element
 
@@ -39,6 +40,22 @@ class Mangahere : ParsedHttpSource() {
         .add("Referer", baseUrl)
 
     override val client: OkHttpClient = super.client.newBuilder()
+        .addInterceptor { chain ->
+            val request = chain.request()
+            val response = chain.proceed(request)
+            if (response.code == 404 && request.url.host == "www.mangahere.cc") {
+                response.close()
+                val newUrl = request.url.newBuilder()
+                    .host("m.mangahere.cc")
+                    .build()
+                val newRequest = request.newBuilder()
+                    .url(newUrl)
+                    .header("Referer", "https://m.mangahere.cc/")
+                    .build()
+                return@addInterceptor chain.proceed(newRequest)
+            }
+            response
+        }
         .cookieJar(
             object : CookieJar {
                 override fun saveFromResponse(url: HttpUrl, cookies: List<Cookie>) {}
@@ -46,7 +63,7 @@ class Mangahere : ParsedHttpSource() {
                     return ArrayList<Cookie>().apply {
                         add(
                             Cookie.Builder()
-                                .domain("www.mangahere.cc")
+                                .domain(if (url.host.contains("m.mangahere.cc")) "m.mangahere.cc" else "www.mangahere.cc")
                                 .path("/")
                                 .name("isAdult")
                                 .value("1")
@@ -152,7 +169,42 @@ class Mangahere : ParsedHttpSource() {
 
     override fun searchMangaNextPageSelector() = "div.pager-list-left a:last-child"
 
+    override fun mangaDetailsRequest(manga: SManga): Request {
+        if (manga.url.contains("one_piece") || manga.url.contains("m.mangahere.cc")) {
+            val path = manga.url.replace("//m.mangahere.cc", "").replace("https://m.mangahere.cc", "")
+            return GET("https://m.mangahere.cc$path", headers)
+        }
+        return super.mangaDetailsRequest(manga)
+    }
+
     override fun mangaDetailsParse(document: Document): SManga {
+        if (document.location().contains("m.mangahere.cc") || document.select(".detail-info").isNotEmpty()) {
+            val manga = SManga.create()
+            manga.title = document.select("meta[property=og:title]").attr("content").ifEmpty {
+                document.title().substringBefore(" - MangaHere Mobile").trim()
+            }
+            manga.author = document.select(".detail-info p:contains(Author) a").text().ifEmpty {
+                document.select(".detail-info p:contains(Author)").text().removePrefix("Author(s):").trim()
+            }
+            manga.genre = document.select(".manga-detail-middle li.choose:contains(Genres)").text().ifEmpty {
+                document.select("meta[property=og:description]").attr("content")
+            }
+            manga.description = document.select("meta[property=og:description]").attr("content").ifEmpty {
+                document.select(".detail-desc, .detail-info-desc").text()
+            }
+            val cover = document.select("meta[property=og:image]").attr("content").ifEmpty {
+                document.select("img.detail-cover").attr("src")
+            }
+            manga.thumbnail_url = if (cover.startsWith("//")) "https:$cover" else cover
+            val statusText = document.select(".detail-info p:contains(Status)").text()
+            manga.status = when {
+                statusText.contains("ongoing", true) -> SManga.ONGOING
+                statusText.contains("completed", true) -> SManga.COMPLETED
+                else -> SManga.UNKNOWN
+            }
+            return manga
+        }
+
         val manga = SManga.create()
         manga.author = document.select(".detail-info-right-say > a").first()?.text()
         manga.genre = document.select(".detail-info-right-tag-list > a").joinToString { it.text() }
@@ -169,11 +221,37 @@ class Mangahere : ParsedHttpSource() {
         }
 
         // Get a chapter, check if the manga is licensed.
-        val aChapterURL = chapterFromElement(document.select(chapterListSelector()).first()!!).url
-        val aChapterDocument = client.newCall(GET("$baseUrl$aChapterURL", headers)).execute().asJsoup()
-        if (aChapterDocument.select("p.detail-block-content").hasText()) manga.status = SManga.LICENSED
+        val firstChapter = document.select(chapterListSelector()).first()
+        if (firstChapter != null) {
+            val aChapterURL = chapterFromElement(firstChapter).url
+            val aChapterDocument = client.newCall(GET("$baseUrl$aChapterURL", headers)).execute().asJsoup()
+            if (aChapterDocument.select("p.detail-block-content").hasText()) manga.status = SManga.LICENSED
+        }
 
         return manga
+    }
+
+    override fun chapterListRequest(manga: SManga): Request {
+        if (manga.url.contains("one_piece") || manga.url.contains("m.mangahere.cc")) {
+            val path = manga.url.replace("//m.mangahere.cc", "").replace("https://m.mangahere.cc", "")
+            return GET("https://m.mangahere.cc$path", headers)
+        }
+        return super.chapterListRequest(manga)
+    }
+
+    override fun chapterListParse(response: Response): List<SChapter> {
+        val document = response.asJsoup()
+        if (document.location().contains("m.mangahere.cc") || document.select(".manga-chapters").isNotEmpty()) {
+            return document.select(".manga-chapters li a").map { element ->
+                SChapter.create().apply {
+                    val rawHref = element.attr("href")
+                    setUrlWithoutDomain(rawHref)
+                    name = element.text()
+                    date_upload = 0L
+                }
+            }
+        }
+        return super.chapterListParse(response)
     }
 
     override fun chapterListSelector() = "ul.detail-main-list > li"
@@ -211,7 +289,34 @@ class Mangahere : ParsedHttpSource() {
         }
     }
 
+    override fun pageListRequest(chapter: SChapter): Request {
+        val url = chapter.url
+        if (url.contains("/roll_manga/")) {
+            val fullUrl = if (url.startsWith("http")) url else "https://m.mangahere.cc$url"
+            return GET(fullUrl, headers)
+        }
+        if (url.contains("m.mangahere.cc") || url.contains("one_piece")) {
+            val path = url.replace("//m.mangahere.cc", "")
+                .replace("https://m.mangahere.cc", "")
+                .replace("https://www.mangahere.cc", "")
+                .replace("/manga/", "/roll_manga/")
+            return GET("https://m.mangahere.cc$path", headers)
+        }
+        return super.pageListRequest(chapter)
+    }
+
     override fun pageListParse(document: Document): List<Page> {
+        val rollImages = document.select(".mangaread-img img, #viewer img")
+        if (rollImages.isNotEmpty()) {
+            val pages = rollImages.mapIndexedNotNull { index, element ->
+                val src = element.attr("data-original").ifEmpty { element.attr("src") }
+                if (src.isEmpty() || src.contains("Loading")) return@mapIndexedNotNull null
+                val fullUrl = if (src.startsWith("//")) "https:$src" else src
+                Page(index, "", fullUrl)
+            }
+            if (pages.isNotEmpty()) return pages
+        }
+
         val bar = document.select("script[src*=chapter_bar]")
         val quickJs = QuickJs.create()
 
