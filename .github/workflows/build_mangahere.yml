@@ -8,6 +8,7 @@ on:
     paths:
       - 'src/en/mangahere/**'
       - 'gradle/libs.versions.toml'
+      - 'settings.gradle.kts'
       - '.github/workflows/build_mangahere.yml'
 
 permissions:
@@ -41,11 +42,12 @@ jobs:
       - name: Build Mangahere extension
         uses: gradle/gradle-build-action@v2
         env:
+          CI_MODULE_GEN: "true"
           ALIAS: ${{ env.ALIAS || secrets.ALIAS }}
           KEY_STORE_PASSWORD: ${{ env.KEY_STORE_PASSWORD || secrets.KEY_STORE_PASSWORD }}
           KEY_PASSWORD: ${{ env.KEY_PASSWORD || secrets.KEY_PASSWORD }}
         with:
-          arguments: :src:en:mangahere:assembleRelease
+          arguments: :extensions:individual:en:mangahere:assembleRelease
 
       - name: Checkout repo branch
         uses: actions/checkout@v4
