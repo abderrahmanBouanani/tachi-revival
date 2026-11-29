@@ -1,0 +1,87 @@
+name: Build Mangahere Extension
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths:
+      - 'src/en/mangahere/**'
+      - 'gradle/libs.versions.toml'
+      - '.github/workflows/build_mangahere.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build Mangahere APK
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout master branch
+        uses: actions/checkout@v4
+
+      - name: Set up JDK
+        uses: actions/setup-java@v4
+        with:
+          java-version: 11
+          distribution: adopt
+
+      - name: Prepare signing key
+        run: |
+          if [ -n "${{ secrets.SIGNING_KEY }}" ]; then
+            echo "${{ secrets.SIGNING_KEY }}" | base64 -d > signingkey.jks
+          else
+            keytool -genkey -v -keystore signingkey.jks -alias tachi -keyalg RSA -keysize 2048 -validity 10000 -storepass tachipass -keypass tachipass -dname "CN=Tachi, OU=Tachi, O=Tachi, L=Unknown, S=Unknown, C=US"
+            echo "ALIAS=tachi" >> $GITHUB_ENV
+            echo "KEY_STORE_PASSWORD=tachipass" >> $GITHUB_ENV
+            echo "KEY_PASSWORD=tachipass" >> $GITHUB_ENV
+          fi
+
+      - name: Build Mangahere extension
+        uses: gradle/gradle-build-action@v2
+        env:
+          ALIAS: ${{ env.ALIAS || secrets.ALIAS }}
+          KEY_STORE_PASSWORD: ${{ env.KEY_STORE_PASSWORD || secrets.KEY_STORE_PASSWORD }}
+          KEY_PASSWORD: ${{ env.KEY_PASSWORD || secrets.KEY_PASSWORD }}
+        with:
+          arguments: :src:en:mangahere:assembleRelease
+
+      - name: Checkout repo branch
+        uses: actions/checkout@v4
+        with:
+          ref: repo
+          path: repo_branch
+
+      - name: Deploy Mangahere APK to repo branch
+        run: |
+          APK_PATH=$(find src/en/mangahere/build/outputs/apk/release/ -name "*.apk" | head -n 1)
+          APK_NAME=$(basename "$APK_PATH")
+          echo "Found APK: $APK_PATH ($APK_NAME)"
+          
+          mkdir -p repo_branch/apk
+          cp -f "$APK_PATH" repo_branch/apk/
+          
+          cd repo_branch
+          
+          python3 -c "
+          import json
+          with open('index.json', 'r') as f:
+              data = json.load(f)
+          for item in data:
+              if item.get('pkg') == 'eu.kanade.tachiyomi.revived.en.mangahere':
+                  item['apk'] = '$APK_NAME'
+                  item['code'] = 20
+                  item['version'] = '1.4.20'
+                  break
+          with open('index.json', 'w') as f:
+              json.dump(data, f, indent=2)
+          with open('index.min.json', 'w') as f:
+              json.dump(data, f, separators=(',', ':'))
+          "
+          
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add apk/"$APK_NAME" index.json index.min.json
+          git commit -m "Update Mangahere extension to v1.4.20" || echo "No changes to commit"
+          git push origin repo
