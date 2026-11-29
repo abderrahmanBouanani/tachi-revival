@@ -1478,7 +1478,7 @@
         "hasCloudflare": 0
       },
       {
-        "name": "コミコ",
+        "name": "\u30b3\u30df\u30b3",
         "lang": "ja",
         "id": "4991718230921189832",
         "baseUrl": "https://www.comico.jp",
@@ -1486,7 +1486,7 @@
         "hasCloudflare": 0
       },
       {
-        "name": "코미코",
+        "name": "\ucf54\ubbf8\ucf54",
         "lang": "ko",
         "id": "7725570951439346591",
         "baseUrl": "https://www.comico.kr",
@@ -6876,7 +6876,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: عرب تونز",
+    "name": "Tachiyomi: \u0639\u0631\u0628 \u062a\u0648\u0646\u0632",
     "pkg": "eu.kanade.tachiyomi.revived.ar.arabtoons",
     "apk": "tachiyomi-ar.arabtoons-revived-v1.4.32.apk",
     "lang": "ar",
@@ -6887,7 +6887,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "عرب تونز",
+        "name": "\u0639\u0631\u0628 \u062a\u0648\u0646\u0632",
         "lang": "ar",
         "id": "2424761902286195560",
         "baseUrl": "https://arabtoons.net",
@@ -6897,7 +6897,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: أريا مانجا",
+    "name": "Tachiyomi: \u0623\u0631\u064a\u0627 \u0645\u0627\u0646\u062c\u0627",
     "pkg": "eu.kanade.tachiyomi.revived.ar.areamanga",
     "apk": "tachiyomi-ar.areamanga-revived-v1.4.27.apk",
     "lang": "ar",
@@ -6908,7 +6908,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "أريا مانجا",
+        "name": "\u0623\u0631\u064a\u0627 \u0645\u0627\u0646\u062c\u0627",
         "lang": "ar",
         "id": "8112280317896333809",
         "baseUrl": "https://www.areascans.net",
@@ -6960,7 +6960,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: كوميك العرب",
+    "name": "Tachiyomi: \u0643\u0648\u0645\u064a\u0643 \u0627\u0644\u0639\u0631\u0628",
     "pkg": "eu.kanade.tachiyomi.revived.ar.comicarab",
     "apk": "tachiyomi-ar.comicarab-revived-v1.4.32.apk",
     "lang": "ar",
@@ -6971,7 +6971,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "كوميك العرب",
+        "name": "\u0643\u0648\u0645\u064a\u0643 \u0627\u0644\u0639\u0631\u0628",
         "lang": "ar",
         "id": "1368425228570324900",
         "baseUrl": "https://comicarab.com",
@@ -6981,7 +6981,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: شبكة كونان العربية",
+    "name": "Tachiyomi: \u0634\u0628\u0643\u0629 \u0643\u0648\u0646\u0627\u0646 \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
     "pkg": "eu.kanade.tachiyomi.revived.ar.detectiveconanar",
     "apk": "tachiyomi-ar.detectiveconanar-revived-v1.4.34.apk",
     "lang": "ar",
@@ -6992,7 +6992,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "شبكة كونان العربية",
+        "name": "\u0634\u0628\u0643\u0629 \u0643\u0648\u0646\u0627\u0646 \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
         "lang": "ar",
         "id": "5702082694566979718",
         "baseUrl": "https://manga.detectiveconanar.com",
@@ -7023,7 +7023,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: فالكون مانجا",
+    "name": "Tachiyomi: \u0641\u0627\u0644\u0643\u0648\u0646 \u0645\u0627\u0646\u062c\u0627",
     "pkg": "eu.kanade.tachiyomi.revived.ar.falconmanga",
     "apk": "tachiyomi-ar.falconmanga-revived-v1.4.32.apk",
     "lang": "ar",
@@ -7034,7 +7034,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "فالكون مانجا",
+        "name": "\u0641\u0627\u0644\u0643\u0648\u0646 \u0645\u0627\u0646\u062c\u0627",
         "lang": "ar",
         "id": "6199068857713349300",
         "baseUrl": "https://falconmanga.com",
@@ -7044,7 +7044,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: جالاكسي مانجا",
+    "name": "Tachiyomi: \u062c\u0627\u0644\u0627\u0643\u0633\u064a \u0645\u0627\u0646\u062c\u0627",
     "pkg": "eu.kanade.tachiyomi.revived.ar.galaxymanga",
     "apk": "tachiyomi-ar.galaxymanga-revived-v1.4.29.apk",
     "lang": "ar",
@@ -7055,7 +7055,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "جالاكسي مانجا",
+        "name": "\u062c\u0627\u0644\u0627\u0643\u0633\u064a \u0645\u0627\u0646\u062c\u0627",
         "lang": "ar",
         "id": "2729515745226258240",
         "baseUrl": "https://flixscans.com",
@@ -7191,7 +7191,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: مانجا العاشق",
+    "name": "Tachiyomi: \u0645\u0627\u0646\u062c\u0627 \u0627\u0644\u0639\u0627\u0634\u0642",
     "pkg": "eu.kanade.tachiyomi.revived.ar.manga3asq",
     "apk": "tachiyomi-ar.manga3asq-revived-v1.4.34.apk",
     "lang": "ar",
@@ -7202,7 +7202,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "مانجا العاشق",
+        "name": "\u0645\u0627\u0646\u062c\u0627 \u0627\u0644\u0639\u0627\u0634\u0642",
         "lang": "ar",
         "id": "1073624495230267708",
         "baseUrl": "https://3asq.org",
@@ -7223,7 +7223,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "مانجا العرب",
+        "name": "\u0645\u0627\u0646\u062c\u0627 \u0627\u0644\u0639\u0631\u0628",
         "lang": "ar",
         "id": "8899980966961724489",
         "baseUrl": "https://manga.ae",
@@ -7254,7 +7254,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: مانجا ليك",
+    "name": "Tachiyomi: \u0645\u0627\u0646\u062c\u0627 \u0644\u064a\u0643",
     "pkg": "eu.kanade.tachiyomi.revived.ar.mangalek",
     "apk": "tachiyomi-ar.mangalek-revived-v1.4.36.apk",
     "lang": "ar",
@@ -7265,7 +7265,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "مانجا ليك",
+        "name": "\u0645\u0627\u0646\u062c\u0627 \u0644\u064a\u0643",
         "lang": "ar",
         "id": "918460697583900080",
         "baseUrl": "https://manga-lek.net",
@@ -7275,7 +7275,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: مانجا ليكس",
+    "name": "Tachiyomi: \u0645\u0627\u0646\u062c\u0627 \u0644\u064a\u0643\u0633",
     "pkg": "eu.kanade.tachiyomi.revived.ar.mangaleks",
     "apk": "tachiyomi-ar.mangaleks-revived-v1.4.32.apk",
     "lang": "ar",
@@ -7286,7 +7286,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "مانجا ليكس",
+        "name": "\u0645\u0627\u0646\u062c\u0627 \u0644\u064a\u0643\u0633",
         "lang": "ar",
         "id": "1367832367227261160",
         "baseUrl": "https://mangaleks.com",
@@ -7296,7 +7296,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: مانجا لينك",
+    "name": "Tachiyomi: \u0645\u0627\u0646\u062c\u0627 \u0644\u064a\u0646\u0643",
     "pkg": "eu.kanade.tachiyomi.revived.ar.mangalinkio",
     "apk": "tachiyomi-ar.mangalinkio-revived-v1.4.35.apk",
     "lang": "ar",
@@ -7307,7 +7307,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "مانجا لينك",
+        "name": "\u0645\u0627\u0646\u062c\u0627 \u0644\u064a\u0646\u0643",
         "lang": "ar",
         "id": "3568795724496898351",
         "baseUrl": "https://mangalink.io",
@@ -7527,7 +7527,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: مانجا اون لاين",
+    "name": "Tachiyomi: \u0645\u0627\u0646\u062c\u0627 \u0627\u0648\u0646 \u0644\u0627\u064a\u0646",
     "pkg": "eu.kanade.tachiyomi.revived.ar.onma",
     "apk": "tachiyomi-ar.onma-revived-v1.4.6.apk",
     "lang": "ar",
@@ -7538,7 +7538,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "مانجا اون لاين",
+        "name": "\u0645\u0627\u0646\u062c\u0627 \u0627\u0648\u0646 \u0644\u0627\u064a\u0646",
         "lang": "ar",
         "id": "335499577904379512",
         "baseUrl": "https://onma.top",
@@ -7622,7 +7622,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "مانجا شقاع",
+        "name": "\u0645\u0627\u0646\u062c\u0627 \u0634\u0642\u0627\u0639",
         "lang": "ar",
         "id": "6262106764679184511",
         "baseUrl": "https://www.shqqaa.com",
@@ -7653,7 +7653,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: فيكس مانجا",
+    "name": "Tachiyomi: \u0641\u064a\u0643\u0633 \u0645\u0627\u0646\u062c\u0627",
     "pkg": "eu.kanade.tachiyomi.revived.ar.vexmanga",
     "apk": "tachiyomi-ar.vexmanga-revived-v1.4.30.apk",
     "lang": "ar",
@@ -7664,7 +7664,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "فيكس مانجا",
+        "name": "\u0641\u064a\u0643\u0633 \u0645\u0627\u0646\u062c\u0627",
         "lang": "ar",
         "id": "4799422441662896170",
         "baseUrl": "https://vexmanga.com",
@@ -8913,7 +8913,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Danke fürs Lesen",
+    "name": "Tachiyomi: Danke f\u00fcrs Lesen",
     "pkg": "eu.kanade.tachiyomi.revived.en.dankefurslesen",
     "apk": "tachiyomi-en.dankefurslesen-revived-v1.4.5.apk",
     "lang": "en",
@@ -8924,7 +8924,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Danke fürs Lesen",
+        "name": "Danke f\u00fcrs Lesen",
         "lang": "en",
         "id": "370316150648855996",
         "baseUrl": "https://danke.moe",
@@ -12328,10 +12328,10 @@
   {
     "name": "Tachiyomi: Mangahere",
     "pkg": "eu.kanade.tachiyomi.revived.en.mangahere",
-    "apk": "tachiyomi-en.mangahere-revived-v1.4.19.apk",
+    "apk": "tachiyomi-en.mangahere-revived-v1.4.20-release.apk",
     "lang": "en",
-    "code": 19,
-    "version": "1.4.19",
+    "code": 20,
+    "version": "1.4.20",
     "nsfw": 0,
     "hasReadme": 0,
     "hasChangelog": 0,
@@ -24756,7 +24756,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Akimangá",
+    "name": "Tachiyomi: Akimang\u00e1",
     "pkg": "eu.kanade.tachiyomi.revived.pt.akimanga",
     "apk": "tachiyomi-pt.akimanga-revived-v1.4.32.apk",
     "lang": "pt-BR",
@@ -24767,7 +24767,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Akimangá",
+        "name": "Akimang\u00e1",
         "lang": "pt-BR",
         "id": "4815320064022038290",
         "baseUrl": "https://akimanga.com",
@@ -25008,7 +25008,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Café com Yaoi",
+    "name": "Tachiyomi: Caf\u00e9 com Yaoi",
     "pkg": "eu.kanade.tachiyomi.revived.pt.cafecomyaoi",
     "apk": "tachiyomi-pt.cafecomyaoi-revived-v1.4.33.apk",
     "lang": "pt-BR",
@@ -25019,7 +25019,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Café com Yaoi",
+        "name": "Caf\u00e9 com Yaoi",
         "lang": "pt-BR",
         "id": "340055543197648554",
         "baseUrl": "http://cafecomyaoi.com.br",
@@ -25239,7 +25239,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Franxx Mangás",
+    "name": "Tachiyomi: Franxx Mang\u00e1s",
     "pkg": "eu.kanade.tachiyomi.revived.pt.franxxmangas",
     "apk": "tachiyomi-pt.franxxmangas-revived-v1.4.27.apk",
     "lang": "pt-BR",
@@ -25250,7 +25250,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Franxx Mangás",
+        "name": "Franxx Mang\u00e1s",
         "lang": "pt-BR",
         "id": "1082329368612094336",
         "baseUrl": "https://franxxmangas.net",
@@ -25491,7 +25491,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Sagrado Império da Britannia",
+    "name": "Tachiyomi: Sagrado Imp\u00e9rio da Britannia",
     "pkg": "eu.kanade.tachiyomi.revived.pt.imperiodabritannia",
     "apk": "tachiyomi-pt.imperiodabritannia-revived-v1.4.32.apk",
     "lang": "pt-BR",
@@ -25502,7 +25502,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Sagrado Império da Britannia",
+        "name": "Sagrado Imp\u00e9rio da Britannia",
         "lang": "pt-BR",
         "id": "7355004027880350247",
         "baseUrl": "https://imperiodabritannia.com",
@@ -25512,7 +25512,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Império Scans",
+    "name": "Tachiyomi: Imp\u00e9rio Scans",
     "pkg": "eu.kanade.tachiyomi.revived.pt.imperioscans",
     "apk": "tachiyomi-pt.imperioscans-revived-v1.4.33.apk",
     "lang": "pt-BR",
@@ -25523,7 +25523,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Império Scans",
+        "name": "Imp\u00e9rio Scans",
         "lang": "pt-BR",
         "id": "1369117541868504584",
         "baseUrl": "https://imperioscans.com.br",
@@ -25596,7 +25596,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Ler Mangá",
+    "name": "Tachiyomi: Ler Mang\u00e1",
     "pkg": "eu.kanade.tachiyomi.revived.pt.lermanga",
     "apk": "tachiyomi-pt.lermanga-revived-v1.4.4.apk",
     "lang": "pt-BR",
@@ -25607,7 +25607,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Ler Mangá",
+        "name": "Ler Mang\u00e1",
         "lang": "pt-BR",
         "id": "8835611358722000524",
         "baseUrl": "https://lermanga.org",
@@ -25701,7 +25701,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Mangá Nanquim",
+    "name": "Tachiyomi: Mang\u00e1 Nanquim",
     "pkg": "eu.kanade.tachiyomi.revived.pt.mangananquim",
     "apk": "tachiyomi-pt.mangananquim-revived-v1.4.32.apk",
     "lang": "pt-BR",
@@ -25712,7 +25712,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Mangá Nanquim",
+        "name": "Mang\u00e1 Nanquim",
         "lang": "pt-BR",
         "id": "7307221978155754822",
         "baseUrl": "https://mangananquim.com",
@@ -25722,7 +25722,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Mangás Chan",
+    "name": "Tachiyomi: Mang\u00e1s Chan",
     "pkg": "eu.kanade.tachiyomi.revived.pt.mangaschan",
     "apk": "tachiyomi-pt.mangaschan-revived-v1.4.28.apk",
     "lang": "pt-BR",
@@ -25733,7 +25733,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Mangás Chan",
+        "name": "Mang\u00e1s Chan",
         "lang": "pt-BR",
         "id": "2691607827452752161",
         "baseUrl": "https://mangaschan.net",
@@ -25743,7 +25743,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Mangás Online",
+    "name": "Tachiyomi: Mang\u00e1s Online",
     "pkg": "eu.kanade.tachiyomi.revived.pt.mangasonline",
     "apk": "tachiyomi-pt.mangasonline-revived-v1.4.27.apk",
     "lang": "pt-BR",
@@ -25754,7 +25754,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Mangás Online",
+        "name": "Mang\u00e1s Online",
         "lang": "pt-BR",
         "id": "2782054023338547343",
         "baseUrl": "https://mangasonline.cc",
@@ -25764,7 +25764,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: ROG Mangás",
+    "name": "Tachiyomi: ROG Mang\u00e1s",
     "pkg": "eu.kanade.tachiyomi.revived.pt.mangasoverall",
     "apk": "tachiyomi-pt.mangasoverall-revived-v1.4.33.apk",
     "lang": "pt-BR",
@@ -25775,7 +25775,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "ROG Mangás",
+        "name": "ROG Mang\u00e1s",
         "lang": "pt-BR",
         "id": "7865569692125193686",
         "baseUrl": "https://rogmangas.com",
@@ -26037,7 +26037,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Passa Mão Scan",
+    "name": "Tachiyomi: Passa M\u00e3o Scan",
     "pkg": "eu.kanade.tachiyomi.revived.pt.passamaoscan",
     "apk": "tachiyomi-pt.passamaoscan-revived-v1.4.32.apk",
     "lang": "pt-BR",
@@ -26048,7 +26048,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Passa Mão Scan",
+        "name": "Passa M\u00e3o Scan",
         "lang": "pt-BR",
         "id": "872181132221508347",
         "baseUrl": "https://passamaoscan.com",
@@ -26457,7 +26457,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Tsundoku Traduções",
+    "name": "Tachiyomi: Tsundoku Tradu\u00e7\u00f5es",
     "pkg": "eu.kanade.tachiyomi.revived.pt.tsundokutraducoes",
     "apk": "tachiyomi-pt.tsundokutraducoes-revived-v1.4.36.apk",
     "lang": "pt-BR",
@@ -26468,7 +26468,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Tsundoku Traduções",
+        "name": "Tsundoku Tradu\u00e7\u00f5es",
         "lang": "pt-BR",
         "id": "2091088265283814173",
         "baseUrl": "https://tsundoku.com.br",
@@ -26646,7 +26646,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Yomu Mangás",
+    "name": "Tachiyomi: Yomu Mang\u00e1s",
     "pkg": "eu.kanade.tachiyomi.revived.pt.yomumangas",
     "apk": "tachiyomi-pt.yomumangas-revived-v1.4.3.apk",
     "lang": "pt-BR",
@@ -26657,7 +26657,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Yomu Mangás",
+        "name": "Yomu Mang\u00e1s",
         "lang": "pt-BR",
         "id": "1636954121036022614",
         "baseUrl": "https://yomumangas.com",
@@ -26667,7 +26667,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Yugen Mangás",
+    "name": "Tachiyomi: Yugen Mang\u00e1s",
     "pkg": "eu.kanade.tachiyomi.revived.pt.yugenmangas",
     "apk": "tachiyomi-pt.yugenmangas-revived-v1.4.38.apk",
     "lang": "pt-BR",
@@ -26678,7 +26678,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Yugen Mangás",
+        "name": "Yugen Mang\u00e1s",
         "lang": "pt-BR",
         "id": "386974442889227227",
         "baseUrl": "https://yugenmangas.net.br",
@@ -27150,7 +27150,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Русификация",
+    "name": "Tachiyomi: \u0420\u0443\u0441\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f",
     "pkg": "eu.kanade.tachiyomi.revived.ru.russification",
     "apk": "tachiyomi-ru.russification-revived-v1.4.3.apk",
     "lang": "ru",
@@ -27161,7 +27161,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Русификация",
+        "name": "\u0420\u0443\u0441\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f",
         "lang": "ru",
         "id": "1292482610547376621",
         "baseUrl": "https://rusmanga.ru",
@@ -27570,7 +27570,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: สดใสเมะ",
+    "name": "Tachiyomi: \u0e2a\u0e14\u0e43\u0e2a\u0e40\u0e21\u0e30",
     "pkg": "eu.kanade.tachiyomi.revived.th.sodsaime",
     "apk": "tachiyomi-th.sodsaime-revived-v1.4.28.apk",
     "lang": "th",
@@ -27581,7 +27581,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "สดใสเมะ",
+        "name": "\u0e2a\u0e14\u0e43\u0e2a\u0e40\u0e21\u0e30",
         "lang": "th",
         "id": "8174267898467838103",
         "baseUrl": "http://www.xn--l3c0azab5a2gta.com",
@@ -27675,7 +27675,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Çizgi Roman Arşivi",
+    "name": "Tachiyomi: \u00c7izgi Roman Ar\u015fivi",
     "pkg": "eu.kanade.tachiyomi.revived.tr.cizgiromanarsivi",
     "apk": "tachiyomi-tr.cizgiromanarsivi-revived-v1.4.32.apk",
     "lang": "tr",
@@ -27686,7 +27686,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Çizgi Roman Arşivi",
+        "name": "\u00c7izgi Roman Ar\u015fivi",
         "lang": "tr",
         "id": "1898551316786250768",
         "baseUrl": "https://cizgiromanarsivi.com",
@@ -28011,7 +28011,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Manga Şehri",
+    "name": "Tachiyomi: Manga \u015eehri",
     "pkg": "eu.kanade.tachiyomi.revived.tr.mangasehri",
     "apk": "tachiyomi-tr.mangasehri-revived-v1.4.33.apk",
     "lang": "tr",
@@ -28022,7 +28022,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Manga Şehri",
+        "name": "Manga \u015eehri",
         "lang": "tr",
         "id": "765479493052253014",
         "baseUrl": "https://manga-sehri.com",
@@ -28137,7 +28137,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Rüya Manga",
+    "name": "Tachiyomi: R\u00fcya Manga",
     "pkg": "eu.kanade.tachiyomi.revived.tr.ruyamanga",
     "apk": "tachiyomi-tr.ruyamanga-revived-v1.4.33.apk",
     "lang": "tr",
@@ -28148,7 +28148,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Rüya Manga",
+        "name": "R\u00fcya Manga",
         "lang": "tr",
         "id": "5786550835901373927",
         "baseUrl": "https://www.ruyamanga.com",
@@ -28179,7 +28179,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: Shadow Çeviri",
+    "name": "Tachiyomi: Shadow \u00c7eviri",
     "pkg": "eu.kanade.tachiyomi.revived.tr.shadowceviri",
     "apk": "tachiyomi-tr.shadowceviri-revived-v1.4.8.apk",
     "lang": "tr",
@@ -28190,7 +28190,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Shadow Çeviri",
+        "name": "Shadow \u00c7eviri",
         "lang": "tr",
         "id": "3852979672050614736",
         "baseUrl": "https://shadowceviri.blogspot.com",
@@ -28631,7 +28631,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Ngôn Phong",
+        "name": "Ng\u00f4n Phong",
         "lang": "vi",
         "id": "7268977637085631557",
         "baseUrl": "https://www.ngonphong.com",
@@ -28673,7 +28673,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Ổ Cú Mèo",
+        "name": "\u1ed4 C\u00fa M\u00e8o",
         "lang": "vi",
         "id": "8330490015365279279",
         "baseUrl": "https://www.ocumoe.com",
@@ -28715,7 +28715,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "Team Lạnh Lùng",
+        "name": "Team L\u1ea1nh L\u00f9ng",
         "lang": "vi",
         "id": "1832370231745386795",
         "baseUrl": "https://teamlanhlung.me",
@@ -28841,7 +28841,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "百漫谷",
+        "name": "\u767e\u6f2b\u8c37",
         "lang": "zh",
         "id": "6537411878674780825",
         "baseUrl": "https://www.darpou.com/",
@@ -28851,7 +28851,7 @@
     ]
   },
   {
-    "name": "Tachiyomi: 巴卡漫画",
+    "name": "Tachiyomi: \u5df4\u5361\u6f2b\u753b",
     "pkg": "eu.kanade.tachiyomi.revived.zh.bakamh",
     "apk": "tachiyomi-zh.bakamh-revived-v1.4.32.apk",
     "lang": "zh",
@@ -28862,7 +28862,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "巴卡漫画",
+        "name": "\u5df4\u5361\u6f2b\u753b",
         "lang": "zh",
         "id": "3712194609356981776",
         "baseUrl": "https://bakamh.com",
@@ -28883,7 +28883,7 @@
     "hasChangelog": 1,
     "sources": [
       {
-        "name": "包子漫画",
+        "name": "\u5305\u5b50\u6f2b\u753b",
         "lang": "zh",
         "id": "5724751873601868259",
         "baseUrl": "https://cn.baozimh.com",
@@ -28904,7 +28904,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "包子漫画导航",
+        "name": "\u5305\u5b50\u6f2b\u753b\u5bfc\u822a",
         "lang": "zh",
         "id": "774030471139699415",
         "baseUrl": "https://baozimh.org",
@@ -28925,7 +28925,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "《崩坏3》IP站",
+        "name": "\u300a\u5d29\u574f3\u300bIP\u7ad9",
         "lang": "zh",
         "id": "5943234929466346733",
         "baseUrl": "https://comic.bh3.com",
@@ -28946,7 +28946,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "哔哩哔哩漫画",
+        "name": "\u54d4\u54e9\u54d4\u54e9\u6f2b\u753b",
         "lang": "zh-Hans",
         "id": "3561131545129718586",
         "baseUrl": "https://manga.bilibili.com",
@@ -28967,7 +28967,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "香香腐宅",
+        "name": "\u9999\u9999\u8150\u5b85",
         "lang": "zh",
         "id": "1471112097704477289",
         "baseUrl": "https://boylov.xyz",
@@ -28988,7 +28988,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "無限動漫",
+        "name": "\u7121\u9650\u52d5\u6f2b",
         "lang": "zh",
         "id": "8110122805257580230",
         "baseUrl": "https://www.comicabc.com",
@@ -29009,7 +29009,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "嘀嗒漫画",
+        "name": "\u5600\u55d2\u6f2b\u753b",
         "lang": "zh",
         "id": "6573248371629723535",
         "baseUrl": "https://www.didamanhua.com",
@@ -29030,7 +29030,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "滴漫吧",
+        "name": "\u6ef4\u6f2b\u5427",
         "lang": "zh",
         "id": "9216086787741900068",
         "baseUrl": "https://www.dimanba.com",
@@ -29051,7 +29051,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "动漫之家",
+        "name": "\u52a8\u6f2b\u4e4b\u5bb6",
         "lang": "zh",
         "id": "2884190037559093788",
         "baseUrl": "https://m.dmzj.com",
@@ -29093,7 +29093,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "古风漫画网",
+        "name": "\u53e4\u98ce\u6f2b\u753b\u7f51",
         "lang": "zh",
         "id": "4341893737383682159",
         "baseUrl": "https://www.gufengmh.com",
@@ -29114,7 +29114,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "嗨皮漫画",
+        "name": "\u55e8\u76ae\u6f2b\u753b",
         "lang": "zh",
         "id": "6523822705383645833",
         "baseUrl": "https://m.happymh.com",
@@ -29135,7 +29135,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "爱米推漫画",
+        "name": "\u7231\u7c73\u63a8\u6f2b\u753b",
         "lang": "zh",
         "id": "5157380471854010675",
         "baseUrl": "https://www.imitui.com",
@@ -29156,7 +29156,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "爱奇艺叭嗒",
+        "name": "\u7231\u5947\u827a\u53ed\u55d2",
         "lang": "zh",
         "id": "2198877009406729694",
         "baseUrl": "https://www.iqiyi.com/manhua",
@@ -29177,7 +29177,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "禁漫天堂",
+        "name": "\u7981\u6f2b\u5929\u5802",
         "lang": "zh",
         "id": "6286738698187452081",
         "baseUrl": "https://18comic.vip",
@@ -29198,7 +29198,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "快看漫画",
+        "name": "\u5feb\u770b\u6f2b\u753b",
         "lang": "zh",
         "id": "8099870292642776005",
         "baseUrl": "https://www.kuaikanmanhua.com",
@@ -29219,7 +29219,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "快快漫画3",
+        "name": "\u5feb\u5feb\u6f2b\u753b3",
         "lang": "zh",
         "id": "800584643949479296",
         "baseUrl": "https://mobile3.manhuaorg.com",
@@ -29261,7 +29261,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "漫画DB",
+        "name": "\u6f2b\u753bDB",
         "lang": "zh",
         "id": "1708305859302188895",
         "baseUrl": "https://www.manhuadb.com",
@@ -29282,7 +29282,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "优酷漫画",
+        "name": "\u4f18\u9177\u6f2b\u753b",
         "lang": "zh",
         "id": "1637952806167036168",
         "baseUrl": "http://www.ykmh.com",
@@ -29303,7 +29303,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "漫画柜",
+        "name": "\u6f2b\u753b\u67dc",
         "lang": "zh",
         "id": "7057750772596492765",
         "baseUrl": "https://www.manhuagui.com",
@@ -29324,7 +29324,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "漫画人",
+        "name": "\u6f2b\u753b\u4eba",
         "lang": "zh",
         "id": "3616827811449702173",
         "baseUrl": "http://mangaapi.manhuaren.com",
@@ -29345,7 +29345,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "漫画屋",
+        "name": "\u6f2b\u753b\u5c4b",
         "lang": "zh",
         "id": "3279300917142951720",
         "baseUrl": "https://www.mhua5.com",
@@ -29366,7 +29366,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "漫蛙",
+        "name": "\u6f2b\u86d9",
         "lang": "zh",
         "id": "1795888684783606321",
         "baseUrl": "https://manwa.me",
@@ -29408,7 +29408,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "哔咔漫画",
+        "name": "\u54d4\u5494\u6f2b\u753b",
         "lang": "zh",
         "id": "5768337869316468367",
         "baseUrl": "https://picaapi.picacomic.com",
@@ -29429,7 +29429,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "亲亲漫画",
+        "name": "\u4eb2\u4eb2\u6f2b\u753b",
         "lang": "zh",
         "id": "5708464438257530526",
         "baseUrl": "https://www.acgud.com",
@@ -29450,7 +29450,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "肉漫屋",
+        "name": "\u8089\u6f2b\u5c4b",
         "lang": "zh",
         "id": "3647420805839021718",
         "baseUrl": "https://roum2.xyz",
@@ -29471,10 +29471,10 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "6漫画",
+        "name": "6\u6f2b\u753b",
         "lang": "zh",
         "id": "7259486566651312186",
-        "baseUrl": "http://www.sixmanhua.com#6漫画, http://www.qiximh3.com#七夕漫画",
+        "baseUrl": "http://www.sixmanhua.com#6\u6f2b\u753b, http://www.qiximh3.com#\u4e03\u5915\u6f2b\u753b",
         "versionId": 1,
         "hasCloudflare": 0
       }
@@ -29492,7 +29492,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "腾讯动漫",
+        "name": "\u817e\u8baf\u52a8\u6f2b",
         "lang": "zh",
         "id": "6353436350537369479",
         "baseUrl": "https://m.ac.qq.com",
@@ -29513,7 +29513,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "泰拉记事社",
+        "name": "\u6cf0\u62c9\u8bb0\u4e8b\u793e",
         "lang": "zh",
         "id": "4585134706567717130",
         "baseUrl": "https://terra-historicus.hypergryph.com",
@@ -29555,7 +29555,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "紳士漫畫",
+        "name": "\u7d33\u58eb\u6f2b\u756b",
         "lang": "zh",
         "id": "6551136894818591762",
         "baseUrl": "https://www.htmanga9.top, https://www.htmanga7.top, https://www.htmanga6.top, https://www.htmanga3.top, https://www.htmanga4.top, https://www.htmanga5.top",
@@ -29576,7 +29576,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "57漫画",
+        "name": "57\u6f2b\u753b",
         "lang": "zh",
         "id": "6973908146706613748",
         "baseUrl": "http://www.wuqimh.net",
@@ -29597,7 +29597,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "一耽女孩",
+        "name": "\u4e00\u803d\u5973\u5b69",
         "lang": "zh",
         "id": "2417676426413230210",
         "baseUrl": "https://ydan.cc",
@@ -29618,7 +29618,7 @@
     "hasChangelog": 0,
     "sources": [
       {
-        "name": "zero搬运网",
+        "name": "zero\u642c\u8fd0\u7f51",
         "lang": "zh",
         "id": "8743284448117690086",
         "baseUrl": "http://www.zerobywgbo2.com",
