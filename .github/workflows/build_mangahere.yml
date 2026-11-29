@@ -7,6 +7,7 @@ on:
       - master
     paths:
       - 'src/en/mangahere/**'
+      - 'common.gradle'
       - 'gradle/libs.versions.toml'
       - 'settings.gradle.kts'
       - '.github/workflows/build_mangahere.yml'

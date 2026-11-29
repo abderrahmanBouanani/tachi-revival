@@ -80,7 +80,10 @@ android {
 
     kotlinOptions {
         jvmTarget = JavaVersion.VERSION_1_8.toString()
-        freeCompilerArgs += "-opt-in=kotlinx.serialization.ExperimentalSerializationApi"
+        freeCompilerArgs += [
+            "-opt-in=kotlinx.serialization.ExperimentalSerializationApi",
+            "-Xskip-metadata-version-check",
+        ]
     }
 
     kotlinter {
